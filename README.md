@@ -1,5 +1,14 @@
 # Skyforge
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/forward-labs.svg">
+    <img src="docs/brand/forward-labs-light.svg" alt="Forward Labs" width="260">
+  </picture>
+</p>
+
+A Forward Labs project.
+
 The patches and netlab topologies we run in Skyforge, our network lab platform on Kubernetes. Shared as is: this is our setup, not a product.
 
 We run it on Talos Linux with Cilium, KubeVirt and Multus. netlab compiles each lab, KNE deploys it, and meshnet wires the links (VXLAN across nodes).
